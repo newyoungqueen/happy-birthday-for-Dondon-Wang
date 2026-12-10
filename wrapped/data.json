@@ -1,0 +1,304 @@
+{
+  "title": "OUR WECHAT WRAPPED.",
+  "period": {
+    "start": "2025-12-10",
+    "end": "2026-12-09",
+    "last_message": "2026-12-09 14:54:56"
+  },
+  "total": 8996,
+  "senders": {
+    "Naim": 5804,
+    "朋友": 3192
+  },
+  "active_days": {
+    "Naim": 151,
+    "朋友": 150
+  },
+  "monthly": [
+    {
+      "month": "2025-12",
+      "count": 120
+    },
+    {
+      "month": "2026-01",
+      "count": 868
+    },
+    {
+      "month": "2026-02",
+      "count": 616
+    },
+    {
+      "month": "2026-03",
+      "count": 438
+    },
+    {
+      "month": "2026-04",
+      "count": 342
+    },
+    {
+      "month": "2026-05",
+      "count": 1272
+    },
+    {
+      "month": "2026-06",
+      "count": 177
+    },
+    {
+      "month": "2026-07",
+      "count": 610
+    },
+    {
+      "month": "2026-08",
+      "count": 1921
+    },
+    {
+      "month": "2026-09",
+      "count": 11
+    },
+    {
+      "month": "2026-10",
+      "count": 448
+    },
+    {
+      "month": "2026-11",
+      "count": 1435
+    },
+    {
+      "month": "2026-12",
+      "count": 738
+    }
+  ],
+  "hours": [
+    {
+      "hour": 0,
+      "count": 750
+    },
+    {
+      "hour": 1,
+      "count": 32
+    },
+    {
+      "hour": 2,
+      "count": 0
+    },
+    {
+      "hour": 3,
+      "count": 0
+    },
+    {
+      "hour": 4,
+      "count": 0
+    },
+    {
+      "hour": 5,
+      "count": 0
+    },
+    {
+      "hour": 6,
+      "count": 0
+    },
+    {
+      "hour": 7,
+      "count": 5
+    },
+    {
+      "hour": 8,
+      "count": 16
+    },
+    {
+      "hour": 9,
+      "count": 57
+    },
+    {
+      "hour": 10,
+      "count": 301
+    },
+    {
+      "hour": 11,
+      "count": 249
+    },
+    {
+      "hour": 12,
+      "count": 704
+    },
+    {
+      "hour": 13,
+      "count": 619
+    },
+    {
+      "hour": 14,
+      "count": 741
+    },
+    {
+      "hour": 15,
+      "count": 610
+    },
+    {
+      "hour": 16,
+      "count": 619
+    },
+    {
+      "hour": 17,
+      "count": 548
+    },
+    {
+      "hour": 18,
+      "count": 397
+    },
+    {
+      "hour": 19,
+      "count": 430
+    },
+    {
+      "hour": 20,
+      "count": 658
+    },
+    {
+      "hour": 21,
+      "count": 776
+    },
+    {
+      "hour": 22,
+      "count": 690
+    },
+    {
+      "hour": 23,
+      "count": 794
+    }
+  ],
+  "types": [
+    {
+      "name": "文字",
+      "count": 6589,
+      "Naim": 3991,
+      "friend": 2598
+    },
+    {
+      "name": "动画表情",
+      "count": 1356,
+      "Naim": 1287,
+      "friend": 69
+    },
+    {
+      "name": "应用消息",
+      "count": 495,
+      "Naim": 303,
+      "friend": 192
+    },
+    {
+      "name": "图片",
+      "count": 291,
+      "Naim": 166,
+      "friend": 125
+    },
+    {
+      "name": "语音",
+      "count": 239,
+      "Naim": 42,
+      "friend": 197
+    },
+    {
+      "name": "视频",
+      "count": 18,
+      "Naim": 10,
+      "friend": 8
+    },
+    {
+      "name": "音视频通话",
+      "count": 5,
+      "Naim": 3,
+      "friend": 2
+    },
+    {
+      "name": "位置",
+      "count": 2,
+      "Naim": 1,
+      "friend": 1
+    },
+    {
+      "name": "名片",
+      "count": 1,
+      "Naim": 1,
+      "friend": 0
+    }
+  ],
+  "themes": [
+    {
+      "name": "玩笑与表情",
+      "count": 681
+    },
+    {
+      "name": "情绪与陪伴",
+      "count": 386
+    },
+    {
+      "name": "日常分享",
+      "count": 216
+    },
+    {
+      "name": "学习与工作",
+      "count": 90
+    },
+    {
+      "name": "影像与分享",
+      "count": 70
+    },
+    {
+      "name": "计划与出行",
+      "count": 38
+    }
+  ],
+  "language_dna": {
+    "Naim_baobao_occurrences": 155,
+    "Naim_haha_messages": 73,
+    "Naim_haha_occurrences": 118,
+    "friend_moon_occurrences": 291,
+    "Naim_moon_occurrences": 100,
+    "friend_answer_occurrences": 282,
+    "friend_question_occurrences": 281,
+    "friend_shape_occurrences": 170,
+    "friend_metaphor_occurrences": 113,
+    "long_idiom_messages_on": "2026-11-23",
+    "long_idiom_message_count": 4
+  },
+  "sessions": {
+    "count": 425,
+    "first_friend": 241,
+    "first_friend_pct": 56.7,
+    "first_naim": 184,
+    "first_naim_pct": 43.3,
+    "last_naim": 300,
+    "last_naim_pct": 70.6,
+    "last_friend": 125,
+    "last_friend_pct": 29.4,
+    "largest": {
+      "start": "2026-01-05 23:18:14",
+      "end": "2026-01-06 00:57:51",
+      "messages": 356,
+      "duration_minutes": 99
+    }
+  },
+  "highlights": {
+    "peak_day": "2026-01-06",
+    "peak_day_messages": 285,
+    "peak_month": "2026-08",
+    "peak_month_messages": 1921,
+    "second_month": "2026-11",
+    "second_month_messages": 1435,
+    "third_month": "2026-05",
+    "third_month_messages": 1272,
+    "peak_hour": 23,
+    "peak_hour_messages": 794,
+    "second_hour": 21,
+    "second_hour_messages": 776,
+    "third_hour": 0,
+    "third_hour_messages": 750
+  },
+  "notes": [
+    "统计对象为双方消息，已排除 96 条系统消息；双方消息总数 8,996。",
+    "聊天时段按连续消息间隔超过 30 分钟切分；首条/末条发送者比例描述的是时段边界，不等同于真实话题发起或关系主动性。",
+    "话题统计是关键词命中次数，类别之间可能重叠，不代表逐条人工语义标注。",
+    "2026-11-23 有 4 条超长成语题库消息，显著抬高了‘答案、题目、形容、比喻’等词的原始出现次数；这些不作为日常口头禅。",
+    "2025 年 12 月和 2026 年 12 月都不是完整自然月；2026 年 9 月记录仅 11 条，可能是记录缺口，也可能是实际低谷，不能仅凭这份导出判断原因。"
+  ]
+}

@@ -1,0 +1,63 @@
+/* 环节 1–5 */
+.part{position:fixed;inset:0;z-index:50;background:#000;opacity:0;transition:opacity .7s ease-in-out;overflow:hidden}
+.part.on{opacity:1}
+.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.dim{position:absolute;inset:0;background:rgba(0,0,0,.42);transition:background 1s}
+.glowbtn,.ghost{font:inherit;color:var(--ivory);cursor:pointer;letter-spacing:.35em;transition-property:opacity,transform,color,border-color,background-color;transition-duration:.65s}
+.glowbtn{position:absolute;margin:auto;width:max-content;height:max-content;background:rgba(8,9,9,.3);border:1.5px solid rgba(246,230,183,.85);padding:.75em 2.2em .75em 2.55em;font-size:clamp(18px,2.1vw,28px);animation:btnPulse 2s ease-in-out infinite}
+.glowbtn.b{inset:auto 0 11vh 0}.glowbtn.centered{inset:0;z-index:2;opacity:1}.glowbtn.b2{inset:auto 0 22vh 0;letter-spacing:.14em;text-transform:none}
+.glowbtn:hover{color:var(--pale);border-color:var(--pale)}
+.glowbtn.press{transform:scale(.97)}
+.glowbtn.leaving{opacity:0;transform:scale(.98);pointer-events:none}
+@keyframes btnPulse{0%,100%{box-shadow:0 0 8px rgba(246,230,183,.3),0 0 0 0 rgba(246,230,183,.4)}50%{box-shadow:0 0 28px rgba(246,230,183,.9),0 0 0 15px rgba(246,230,183,0)}}
+.ghost{position:absolute;inset:auto 0 7vh 0;margin:0 auto;width:max-content;background:rgba(8,9,9,.25);border:1px solid rgba(243,235,221,.6);padding:.6em 1.7em .6em 2.1em;font-size:clamp(17px,1.7vw,24px);letter-spacing:.4em}
+.ghost:hover{color:var(--gold);border-color:var(--gold)}
+/* 地球 + 文案 */
+.view{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transition:opacity .7s ease-in-out;padding:0 5vw;text-align:center}
+.view.on{opacity:1}
+#earth{width:min(42vh,66vw);height:min(42vh,66vw);border-radius:50%;box-shadow:0 0 70px 6px rgba(90,160,255,.3);margin-bottom:3vh}
+.etext{font-size:clamp(15px,1.55vw,25px);line-height:1.95;letter-spacing:.06em;max-width:90vw}
+.arrowbtn{margin-top:3vh;width:56px;height:56px;border-radius:50%;background:rgba(8,9,9,.3);border:1.5px solid rgba(246,230,183,.85);color:var(--pale);cursor:pointer;display:grid;place-items:center;animation:btnPulse 2s ease-in-out infinite;transition-property:opacity,transform}
+.arrowbtn{pointer-events:none}.arrowbtn.on{pointer-events:auto}
+.arrowbtn svg{animation:arrowBob 1.6s ease-in-out infinite}
+@keyframes arrowBob{50%{translate:0 5px}}
+.pair{--ph:min(54vh,29.5vw);display:flex;gap:4vw;align-items:flex-start;justify-content:center;margin-bottom:9vh} /* 两张照片等高（宽度各按原比例），“最早/最近的合照 + 日期”因此始终在同一水平线上 */
+.pair figure{margin:0;display:flex;flex-direction:column;align-items:center;transition-delay:.1s}.pair figure:nth-child(2){transition-delay:.6s}
+.pair img{display:block;height:var(--ph);width:auto;max-width:none;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.pair figcaption{display:flex;flex-direction:column;align-items:center;gap:.55vh;margin-top:1.6vh;text-align:center;letter-spacing:.1em}.pair .photo-title{font-size:clamp(15px,1.5vw,22px)}.pair .photo-date{font-size:clamp(13px,1.1vw,17px);color:rgba(243,235,221,.76);letter-spacing:.12em}
+/* 微信回顾 */
+#wrapped{position:absolute;inset:0;z-index:1;width:100%;height:100%;border:0;background:#10110d;opacity:0;pointer-events:none;transition:opacity .8s ease-in-out}
+#wrapped.on{opacity:1;pointer-events:auto}
+/* 成就勋章 */
+#cap4{position:absolute;left:0;right:0;top:32%;text-align:center;font-weight:400;font-size:clamp(34px,6.4vw,100px);letter-spacing:.12em;color:#FFF3B8;text-shadow:0 0 8px rgba(255,244,190,.95),0 0 22px rgba(255,232,140,.85),0 0 48px rgba(255,214,96,.6),0 0 90px rgba(255,200,80,.35),0 2px 8px rgba(0,50,100,.28)}
+#dim4{background:rgba(0,0,0,.1)}#dim4.on{background:rgba(0,0,0,.82)}
+#badgeBox{position:absolute;inset:0;padding-bottom:11vh;display:flex;align-items:center;justify-content:center;perspective:1000px;transition-duration:.9s} /* 上移一点：勋章上下各有一行字后，给底部 ENTER 留出空隙 */
+#tilt{display:flex;flex-direction:column;align-items:center;gap:2.6vh;transform-style:preserve-3d;transform:rotateX(calc(var(--rx,0)*1deg)) rotateY(calc(var(--ry,0)*1deg));transition:transform .18s ease-out}
+#bwrap{position:relative;animation:badgeSway 6s ease-in-out infinite alternate,badgePop 1.1s cubic-bezier(.2,1.3,.4,1) both;filter:drop-shadow(0 0 26px rgba(255,205,230,.55)) drop-shadow(0 0 70px rgba(120,200,255,.4))}
+#badgeImg{display:block;height:min(48vh,62vw);width:auto}
+#shine{position:absolute;inset:0;-webkit-mask:url(../assets/badge.png) center/100% 100% no-repeat;mask:url(../assets/badge.png) center/100% 100% no-repeat;background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.8) 50%,transparent 62%) 150% 0/250% 100%;animation:shineMove 3.4s ease-in-out infinite}
+@keyframes badgeSway{from{transform:rotateY(-12deg) rotateX(3deg)}to{transform:rotateY(12deg) rotateX(-3deg)}}
+@keyframes badgePop{from{opacity:0;scale:.4}to{opacity:1;scale:1}}
+@keyframes shineMove{0%{background-position:150% 0}60%,100%{background-position:-60% 0}}
+#badgeName{font-size:clamp(30px,4.2vw,64px);letter-spacing:.3em;padding-left:.3em;color:#F6E6B7;transform:rotateX(10deg);text-shadow:0 1px 0 #c9a45a,0 2px 0 #b38d45,0 3px 0 #9b7733,0 4px 0 #85652a,0 7px 12px rgba(0,0,0,.6),0 0 26px rgba(255,214,120,.7),0 0 60px rgba(255,214,120,.35)}
+#badgeSub{font-size:clamp(18px,2.5vw,36px);letter-spacing:.3em;padding-left:.3em;color:#F3EBDD;text-shadow:0 1px 10px rgba(0,0,0,.55),0 0 24px rgba(255,214,120,.38)}
+@media (max-height:520px){#badgeImg{height:min(40vh,62vw)}}
+/* 盲盒 */
+#boxes{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:5vw}
+.bx{background:none;border:0;padding:0;cursor:pointer;animation:bob 3.4s ease-in-out infinite;transition:opacity .6s,transform .6s,filter .4s}
+.bx:nth-child(2){animation-delay:-1.1s}.bx:nth-child(3){animation-delay:-2.2s}
+.bx img{display:block;height:min(40vh,26vw);width:auto;filter:drop-shadow(0 12px 22px rgba(0,0,0,.55))}
+.bx:hover{filter:drop-shadow(0 0 22px rgba(246,230,183,.65))}
+.bx.away{opacity:.15;pointer-events:none;transform:scale(.9)}
+.bx.shake{animation:boxShake .8s ease-in-out}
+.bx.melt{opacity:0;transform:scale(.4);transition:opacity .5s,transform .6s;animation:none}
+@keyframes bob{50%{translate:0 -10px}}
+@keyframes boxShake{0%,100%{rotate:0deg}15%{rotate:-8deg}35%{rotate:7deg}55%{rotate:-6deg}75%{rotate:4deg}}
+#orb{position:absolute;left:50%;top:50%;width:min(36vh,60vw);height:min(36vh,60vw);margin:calc(min(36vh,60vw)/-2) 0 0 calc(min(36vh,60vw)/-2);border-radius:50%;pointer-events:none;opacity:0;scale:.2;background:radial-gradient(circle,#fff 0%,rgba(255,244,214,.95) 18%,rgba(255,214,140,.55) 42%,rgba(255,214,140,0) 70%);transition:left .7s ease-in-out,top .7s ease-in-out,opacity .5s,scale .6s}
+#orb.burst{opacity:1;scale:1}#orb.center{left:50%;top:44%}#orb.out{opacity:0;scale:1.7;transition:opacity .9s,scale .9s}
+#gift{pointer-events:none;position:absolute;left:50%;top:44%;translate:-50% -50%;opacity:0;scale:.3;transition:opacity .6s,scale .8s cubic-bezier(.2,1.4,.4,1)}
+#gift.on{opacity:1;scale:1}
+#gift img{display:block;height:min(52vh,150vw);width:auto;filter:drop-shadow(0 0 24px rgba(255,236,190,.65)) drop-shadow(0 0 60px rgba(255,214,140,.35))}
+@media (prefers-reduced-motion:reduce){.glowbtn,.arrowbtn,.bx,#bwrap,#shine{animation:none!important}}
+
+@media(max-width:600px){.pair{--ph:min(48vh,29.5vw);gap:3vw;margin-bottom:8vh}.pair .photo-title{font-size:clamp(13px,3.5vw,17px)}.pair .photo-date{font-size:clamp(12px,3vw,14px)}}

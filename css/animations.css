@@ -1,0 +1,14 @@
+@keyframes breathe{50%{opacity:.6}}
+@keyframes halo{50%{transform:scale(1.07)}}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+#enter.on{animation:breathe 3.4s ease-in-out 1s infinite}
+.tw{animation:tw 2.6s ease-in-out infinite}.tw.d{animation-delay:1.3s}
+@media (prefers-reduced-motion:reduce){.tw,#halo,#enter.on{animation:none!important}}
+@keyframes sway{from{rotate:-.8deg}to{rotate:.8deg}}
+@keyframes lagR{from{rotate:-1.1deg}to{rotate:1.1deg}}
+@keyframes floatY{from{translate:0 -1.5px}to{translate:0 1.5px}}
+@keyframes haloBreath{from{opacity:.6}to{opacity:.95}}
+@keyframes bgBreath{50%{opacity:.55}}
+.sway{animation:sway 5.6s ease-in-out -2.8s infinite alternate}
+.lag{animation:lagR 5.6s ease-in-out -2.8s infinite alternate,floatY 4.4s ease-in-out -2.2s infinite alternate}
+@media (prefers-reduced-motion:reduce){.sway,.lag,#mbg::after{animation:none!important}}

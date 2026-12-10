@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>THE FLOWER ZODIAC</title>
+<link rel="preload" href="fonts/zhongsong-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/intro.css">
+</head>
+<body data-stage="OPENING_TEXT">
+<!-- ===== 环节 1–5 ===== -->
+<section id="p1" class="part on"><img class="bgimg" src="assets/cover.png" alt="" draggable="false"><button id="btn5" class="glowbtn b">我们的五年</button></section>
+<section id="p2" class="part" hidden>
+  <div id="p2a" class="view on"><canvas id="earth" width="420" height="420"></canvas>
+    <p id="e1" class="fade rise etext">你的故事从2004年12月10日开始， 我们的故事从2021年开始；</p>
+    <p id="e2" class="fade rise etext">地球已经为你旋转了22年，为我们旋转了5年。</p>
+    <button id="arrow" class="arrowbtn fade rise" aria-label="继续"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></button></div>
+  <div id="p2b" class="view" hidden>
+    <div class="pair">
+      <figure class="fade rise"><img src="assets/photo-earliest.png" alt="最早的合照" draggable="false"><figcaption><span class="photo-title">最早的合照</span><span class="photo-date">2022年4月</span></figcaption></figure>
+      <figure class="fade rise"><img src="assets/photo-latest.jpg" alt="最近的合照" draggable="false"><figcaption><span class="photo-title">最近的合照</span><span class="photo-date">2026年10月</span></figcaption></figure>
+    </div>
+    <button id="enter2" class="ghost fade rise" hidden>ENTER</button></div>
+</section>
+<section id="p3" class="part" hidden>
+  <img class="bgimg" src="assets/new-bg.jpg" alt="" draggable="false"><div class="dim"></div>
+  <iframe id="wrapped" title="OUR WECHAT WRAPPED" allow="fullscreen"></iframe>
+  <button id="btnQ" class="glowbtn centered">你的21岁，我参与了多少？</button>
+</section>
+<section id="p4" class="part" hidden><img class="bgimg" src="assets/beach.jpg" alt="" draggable="false"><div id="dim4" class="dim"></div>
+  <h2 id="cap4" class="fade on">恭喜你，达成一个成就</h2><button id="btnBadge" class="glowbtn b2">claim your achievement badge</button>
+  <div id="badgeBox" class="fade" hidden><div id="tilt"><p id="badgeName">六出海浪</p><div id="bwrap"><img id="badgeImg" src="assets/badge.png" alt="" draggable="false"><div id="shine"></div></div><p id="badgeSub">陪伴我青春的朋友</p></div></div>
+  <button id="enter4" class="ghost fade rise" hidden>ENTER</button></section>
+<section id="p5" class="part" hidden>
+  <div id="boxes"><button class="bx" aria-label="盲盒"><img src="assets/blindbox.png" alt="" draggable="false"></button><button class="bx" aria-label="盲盒"><img src="assets/blindbox.png" alt="" draggable="false"></button><button class="bx" aria-label="盲盒"><img src="assets/blindbox.png" alt="" draggable="false"></button></div>
+  <div id="orb"></div><div id="gift"><img src="assets/earphones.png" alt="" draggable="false"></div>
+  <button id="btnGift" class="ghost fade rise" hidden>Claim your gift of this year</button></section>
+<!-- ===== 环节 6：THE FLOWER ZODIAC（原样） ===== -->
+<div id="bg" class="fade"></div><div id="shade" class="fade"></div>
+<section id="oscene" class="scene fade" hidden><p id="open"></p></section>
+<video id="intro" class="fade" src="assets/intro-video.mp4" playsinline preload="none" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback" hidden></video>
+<button id="enter" class="fade rise" hidden>ENTER</button>
+<section id="tscene" class="scene fade" hidden><p id="typed"></p></section>
+<canvas id="fx"></canvas>
+<section id="sscene" class="scene fade" hidden><div id="track"></div></section>
+<section id="pick" class="scene fade" hidden><h1>挑选4种花朵迎接你的22岁</h1><div id="count">0 / 4 SELECTED</div><div id="grid"></div></section>
+<section id="bscene" class="scene fade" hidden>
+  <div id="bq" class="fade"><div id="bhalo"></div><img id="bimg" src="assets/flower-bouquet.png" alt="" draggable="false"><div id="scan"></div></div>
+  <div id="info">
+    <p id="l1" class="fade rise">你选择的花分别代表：</p><p id="l2" class="fade"></p>
+    <p id="st" class="fade rise">正在检测你的花束，以确定你的年岁星座。</p>
+    <div id="bar" class="fade"><span class="tr"><i></i></span><b>0%</b></div>
+  </div>
+</section>
+<canvas id="wave"></canvas>
+<section id="mscene" class="scene" hidden>
+  <div id="mbg"></div><div id="halo"></div>
+  <div id="nkDrop"><div id="nkSway" class="nki"><div id="nkShake" class="nki">
+    <img id="nkImg" alt="" draggable="false">
+    <div id="hitChain" class="hit"></div><div id="hitDisk" class="hit"></div>
+  </div></div></div>
+  <div id="mtext"><p id="zl" class="fade rise">你的年岁星座是：</p><p id="zn" class="fade rise"></p><p id="zg" class="fade rise"></p><button id="go" class="fade rise">续写缘分</button></div>
+</section>
+<img id="photo" src="assets/final-photo.png" alt="" draggable="false" hidden>
+<pre id="dev" hidden></pre>
+<script src="js/flower-data.js"></script>
+<script src="js/medal-data.js"></script>
+<script src="js/zodiac-algorithm.js"></script>
+<script src="js/animation-controller.js"></script>
+<script src="js/core.js"></script>
+<script src="js/medal.js"></script>
+<script src="js/earth.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
